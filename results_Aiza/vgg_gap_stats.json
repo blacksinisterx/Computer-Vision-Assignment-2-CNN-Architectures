@@ -1,0 +1,9 @@
+{
+  "model_name": "VGGSmall_GAP",
+  "total_parameters": 4787976,
+  "trainable_parameters": 4787976,
+  "flops": 837661184,
+  "cpu_latency_ms": 27.030911445617676,
+  "gpu_inference_time_ms": 1.3101720809936523,
+  "model_size_mb": 18.264678955078125
+}

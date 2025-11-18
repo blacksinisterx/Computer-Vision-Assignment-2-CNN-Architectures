@@ -1,0 +1,9 @@
+{
+  "model_name": "VGGSmall",
+  "total_parameters": 7410952,
+  "trainable_parameters": 7410952,
+  "flops": 840284160,
+  "cpu_latency_ms": 30.494694709777832,
+  "gpu_inference_time_ms": 1.4557957649230957,
+  "model_size_mb": 28.270538330078125
+}

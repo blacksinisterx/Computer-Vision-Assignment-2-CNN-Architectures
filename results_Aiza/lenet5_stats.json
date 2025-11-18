@@ -1,0 +1,9 @@
+{
+  "model_name": "LeNet5",
+  "total_parameters": 354636,
+  "trainable_parameters": 354636,
+  "flops": 3601864,
+  "cpu_latency_ms": 0.9279727935791016,
+  "gpu_inference_time_ms": 0.26908159255981445,
+  "model_size_mb": 1.3528289794921875
+}

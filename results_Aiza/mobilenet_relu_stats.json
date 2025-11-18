@@ -1,0 +1,9 @@
+{
+  "model_name": "MobileNet_ReLU",
+  "total_parameters": 1970360,
+  "trainable_parameters": 1970360,
+  "flops": 27892992,
+  "cpu_latency_ms": 6.768443584442139,
+  "gpu_inference_time_ms": 3.089277744293213,
+  "model_size_mb": 7.516326904296875
+}

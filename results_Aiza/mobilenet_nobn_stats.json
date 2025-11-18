@@ -1,0 +1,9 @@
+{
+  "model_name": "MobileNet_NoBN",
+  "total_parameters": 1962152,
+  "trainable_parameters": 1962152,
+  "flops": 26658048,
+  "cpu_latency_ms": 3.867490291595459,
+  "gpu_inference_time_ms": 1.4832782745361328,
+  "model_size_mb": 7.485015869140625
+}

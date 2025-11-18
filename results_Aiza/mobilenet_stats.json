@@ -1,0 +1,9 @@
+{
+  "model_name": "MobileNet",
+  "total_parameters": 1970360,
+  "trainable_parameters": 1970360,
+  "flops": 27892992,
+  "cpu_latency_ms": 7.009615898132324,
+  "gpu_inference_time_ms": 3.2695412635803223,
+  "model_size_mb": 7.516326904296875
+}

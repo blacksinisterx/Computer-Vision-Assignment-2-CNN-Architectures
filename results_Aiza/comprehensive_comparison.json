@@ -1,0 +1,82 @@
+[
+  {
+    "Model": "LeNet5",
+    "Type": "Classical",
+    "Top-1 Acc (%)": "12.15",
+    "Top-5 Acc (%)": "30.48",
+    "Parameters (M)": "0.35",
+    "FLOPs (G)": "0.00",
+    "CPU Latency (ms)": "0.76",
+    "Model Size (MB)": "1.35"
+  },
+  {
+    "Model": "VGGSmall",
+    "Type": "Modern-VGG",
+    "Top-1 Acc (%)": "0.50",
+    "Top-5 Acc (%)": "2.50",
+    "Parameters (M)": "7.41",
+    "FLOPs (G)": "0.84",
+    "CPU Latency (ms)": "23.54",
+    "Model Size (MB)": "28.27"
+  },
+  {
+    "Model": "MobileNet",
+    "Type": "Modern-Mobile",
+    "Top-1 Acc (%)": "30.28",
+    "Top-5 Acc (%)": "55.94",
+    "Parameters (M)": "1.97",
+    "FLOPs (G)": "0.03",
+    "CPU Latency (ms)": "5.39",
+    "Model Size (MB)": "7.52"
+  },
+  {
+    "Model": "VGGSmall_GAP",
+    "Type": "Ablation-GAP",
+    "Top-1 Acc (%)": "39.12",
+    "Top-5 Acc (%)": "65.52",
+    "Parameters (M)": "4.79",
+    "FLOPs (G)": "0.84",
+    "CPU Latency (ms)": "22.76",
+    "Model Size (MB)": "18.26"
+  },
+  {
+    "Model": "MobileNet_NoBN",
+    "Type": "Ablation-Arch",
+    "Top-1 Acc (%)": "0.50",
+    "Top-5 Acc (%)": "2.50",
+    "Parameters (M)": "1.96",
+    "FLOPs (G)": "0.03",
+    "CPU Latency (ms)": "6.25",
+    "Model Size (MB)": "7.49"
+  },
+  {
+    "Model": "MobileNet_ReLU",
+    "Type": "Ablation-Arch",
+    "Top-1 Acc (%)": "30.46",
+    "Top-5 Acc (%)": "56.64",
+    "Parameters (M)": "1.97",
+    "FLOPs (G)": "0.03",
+    "CPU Latency (ms)": "5.19",
+    "Model Size (MB)": "7.52"
+  },
+  {
+    "Model": "MobileNet_BasicAug",
+    "Type": "Ablation-Aug",
+    "Top-1 Acc (%)": "37.52",
+    "Top-5 Acc (%)": "64.57",
+    "Parameters (M)": "1.97",
+    "FLOPs (G)": "0.03",
+    "CPU Latency (ms)": "23.75",
+    "Model Size (MB)": "7.52"
+  },
+  {
+    "Model": "MobileNet_StrongAug",
+    "Type": "Ablation-Aug",
+    "Top-1 Acc (%)": "40.67",
+    "Top-5 Acc (%)": "68.14",
+    "Parameters (M)": "1.97",
+    "FLOPs (G)": "0.03",
+    "CPU Latency (ms)": "31.24",
+    "Model Size (MB)": "7.52"
+  }
+]

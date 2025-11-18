@@ -1,0 +1,9 @@
+{
+  "train_size": 100000,
+  "val_size": 10000,
+  "num_classes": 200,
+  "image_size": 64,
+  "batch_size": 128,
+  "train_batches": 782,
+  "val_batches": 79
+}
